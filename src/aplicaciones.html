@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Aplicaciones | AI Academy</title>
+  <link rel="stylesheet" href="css/aplicaciones.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- ====== Encabezado principal ====== -->
+  <header class="main-header">
+    <div class="logo-title">
+      <span class="logo">
+        <img src="imagenes/logo.jpg" alt="AI Academy Logo" class="logo-img">
+      </span>
+      <h1 class="logo-title-text">AI Academy</h1>
+    </div>
+    <!-- Menú de navegación centrado -->
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="aplicaciones.html">Aplicaciones</a></li>
+        <li><a href="recursos.html">Recursos</a></li>
+        <li><a href="etica.html">Ética</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="aplicaciones-ia-section">
+      <h2 class="aplicaciones-ia-title">Aplicaciones de la Inteligencia Artificial</h2>
+      <p class="aplicaciones-ia-desc">Descubre cómo la IA puede ayudarte en diferentes aspectos de tu vida diaria.</p>
+      <div class="aplicaciones-ia-grid">
+        <div class="aplicacion-card">
+          <div class="aplicacion-icon">🎨</div>
+          <div>
+            <h3>Arte y Diseño</h3>
+            <p>
+              La inteligencia artificial ha abierto nuevas puertas en el mundo de la creatividad visual. Hoy, cualquier persona puede crear ilustraciones, transformar estilos artísticos, diseñar gráficos o generar imágenes desde cero sin necesidad de conocimientos técnicos avanzados. La IA actúa como una herramienta de apoyo que estimula la expresión artística y permite materializar ideas de manera rápida, intuitiva y original.
+            </p>
+          </div>
+        </div>
+        <div class="aplicacion-card">
+          <div class="aplicacion-icon">🎶</div>
+          <div>
+            <h3>Composición Musical</h3>
+            <p>
+              La creación musical asistida por IA permite generar melodías, acompañamientos y canciones completas con solo unos pocos clics. Ya sea para experimentar con nuevos sonidos o para producir música personalizada, la IA ofrece una forma innovadora y accesible de explorar la creatividad sonora. Esta tecnología potencia tanto a músicos como a quienes están dando sus primeros pasos en la producción musical.
+            </p>
+          </div>
+        </div>
+        <div class="aplicacion-card">
+          <div class="aplicacion-icon">✍️</div>
+          <div>
+            <h3>Escritura Creativa y Redacción</h3>
+            <p>
+              Escribir con apoyo de inteligencia artificial se ha vuelto una práctica común y útil. Ya sea para redactar cuentos, artículos, ensayos o contenidos digitales, la IA puede ayudar a organizar ideas, generar textos coherentes, mejorar la gramática o superar bloqueos creativos. Es una herramienta ideal para estudiantes, escritores, profesionales del marketing y comunicadores.
+            </p>
+          </div>
+        </div>
+        <div class="aplicacion-card">
+          <div class="aplicacion-icon">📚</div>
+          <div>
+            <h3>Investigación y Organización de Información</h3>
+            <p>
+              La IA puede facilitar la búsqueda y el análisis de información para tareas académicas, investigaciones y proyectos. Desde resumir textos complejos hasta generar preguntas clave o estructurar referencias, esta tecnología mejora la eficiencia y profundidad del trabajo intelectual. Además, permite ahorrar tiempo y enfocarse en lo verdaderamente importante: el pensamiento crítico.
+            </p>
+          </div>
+        </div>
+        <div class="aplicacion-card">
+          <div class="aplicacion-icon">💡</div>
+          <div>
+            <h3>Generación y Recopilación de Ideas</h3>
+            <p>
+              Cuando se necesita inspiración o ayuda para comenzar un nuevo proyecto, la IA puede ser una excelente aliada. Es capaz de proponer ideas creativas, generar esquemas, estructurar planes y sugerir alternativas. Esto resulta muy valioso para emprendedores, creadores de contenido, estudiantes o cualquier persona que trabaje con innovación o resolución de problemas.
+            </p>
+          </div>
+        </div>
+        <div class="aplicacion-card">
+          <div class="aplicacion-icon">🖌️</div>
+          <div>
+            <h3>Edición de Imagen y Video</h3>
+            <p>
+              Las herramientas de edición asistida por inteligencia artificial permiten transformar fotos, crear composiciones visuales, editar videos automáticamente y aplicar efectos profesionales sin experiencia previa. Esto hace posible que cualquier persona pueda desarrollar contenido visual de alta calidad para redes sociales, presentaciones, educación o entretenimiento.
+            </p>
+          </div>
+        </div>
+        <div class="aplicacion-card">
+          <div class="aplicacion-icon">🎙️</div>
+          <div>
+            <h3>Voz y Audio</h3>
+            <p>
+              La generación de voz sintética y la edición de audio mediante IA abren nuevas posibilidades para la comunicación. Puedes narrar textos, crear locuciones realistas, producir podcasts o agregar audio a videos de manera automatizada. Estas aplicaciones se integran fácilmente en proyectos educativos, comerciales o personales.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="aplicaciones-ia-conclusion">
+        <h3>Conclusión</h3>
+        <p>
+          La inteligencia artificial se ha convertido en una herramienta transversal que mejora múltiples aspectos de nuestra vida diaria. Su valor no está solo en automatizar tareas, sino en potenciar nuestra creatividad, ampliar nuestras capacidades y simplificar procesos que antes requerían mucho tiempo o experiencia técnica. Al explorar sus aplicaciones, cada persona puede descubrir nuevas formas de crear, aprender y transformar su entorno con ayuda de la tecnología.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====== Pie de página ====== -->
+  <footer class="main-footer">
+    <p>&copy; 2025 AI Academy. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Efecto interactivo: resalta la tarjeta al hacer clic y muestra el título en un alert
+    document.addEventListener('DOMContentLoaded', function () {
+      const cards = document.querySelectorAll('.aplicacion-card');
+      cards.forEach(card => {
+        card.addEventListener('click', function () {
+          // Remueve la clase activa de todas las tarjetas
+          cards.forEach(c => c.classList.remove('aplicacion-card-activa'));
+          // Agrega la clase activa a la tarjeta seleccionada
+          card.classList.add('aplicacion-card-activa');
+          // Muestra el título de la tarjeta en un alert (puedes cambiar esto por un modal o toast)
+          const titulo = card.querySelector('h3');
+          if (titulo) {
+            alert(`Seleccionaste: ${titulo.textContent}`);
+          }
+        });
+        // Accesibilidad: resalta con teclado
+        card.addEventListener('keydown', function(e) {
+          if (e.key === 'Enter' || e.key === ' ') {
+            card.click();
+          }
+        });
+        card.setAttribute('tabindex', '0');
+        card.setAttribute('role', 'button');
+        card.setAttribute('aria-pressed', 'false');
+      });
+    });
+  </script>
+</body>
+</html>

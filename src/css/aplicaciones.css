@@ -1,0 +1,152 @@
+/* ====== Aplicaciones de la IA Section Mejorada ====== */
+.aplicaciones-ia-section {
+  padding: 3.5rem 1.5rem 2.5rem 1.5rem;
+  background: #181c23;
+  color: #e0e0e0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  border-radius: 22px;
+  margin: 3rem auto 2rem auto;
+  max-width: 1150px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.13);
+}
+
+/* Título principal con un degradado azul-verde para un efecto más orgánico */
+.aplicaciones-ia-title {
+  text-align: center;
+  background: linear-gradient(90deg, #4FC3F7 30%, #43e97b 70%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-size: 2.7rem;
+  margin-bottom: 0.7rem;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  text-shadow: 0 2px 8px #222a;
+}
+
+.aplicaciones-ia-desc {
+  text-align: center;
+  margin-bottom: 2.7rem;
+  font-size: 1.25rem;
+  color: #b3b8c5;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.aplicaciones-ia-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 2.5rem 2rem;
+  margin-bottom: 3rem;
+}
+
+.aplicacion-card {
+  background: #23272f;
+  border-radius: 18px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.13);
+  padding: 2.2rem 1.5rem 1.7rem 1.5rem;
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+  transition: 
+    transform 0.18s cubic-bezier(.4,2,.6,1),
+    box-shadow 0.18s cubic-bezier(.4,2,.6,1),
+    background 0.18s;
+  margin-bottom: 1.5rem;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+
+.aplicacion-card:hover,
+.aplicacion-card-activa {
+  transform: translateY(-7px) scale(1.025);
+  box-shadow: 0 8px 32px #4FC3F755, 0 2px 12px #0002;
+  background: #26303a;
+  border: 2px solid #4FC3F7;
+}
+
+.aplicacion-icon {
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #4FC3F7;
+  color: #181c23;
+  border-radius: 12px;
+  font-size: 2rem;
+  box-shadow: 0 2px 8px #4fc3f73a;
+  margin-top: 0.2rem;
+  flex-shrink: 0;
+}
+
+/* Subtítulos de tarjetas con un verde suave */
+.aplicacion-card h3 {
+  background: linear-gradient(90deg, #43e97b 30%, #38f9d7 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 0 0 0.5rem 0;
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.aplicacion-card p {
+  color: #e0e6ed;
+  font-size: 1.08rem;
+  margin: 0;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.aplicaciones-ia-conclusion {
+  background: #1e222a;
+  border-radius: 14px;
+  padding: 2rem 1.5rem;
+  margin-top: 2rem;
+  box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+/* Conclusión título con azul-verde */
+.aplicaciones-ia-conclusion h3 {
+  background: linear-gradient(90deg, #4FC3F7 30%, #43e97b 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 0.7rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.aplicaciones-ia-conclusion p {
+  color: #e0e6ed;
+  margin: 0;
+  font-size: 1.08rem;
+  font-weight: 400;
+}
+
+@media (max-width: 900px) {
+  .aplicaciones-ia-section {
+    padding: 1.5rem 0.5rem;
+  }
+  .aplicaciones-ia-title {
+    font-size: 1.7rem;
+  }
+  .aplicaciones-ia-grid {
+    gap: 1.2rem;
+  }
+  .aplicacion-card {
+    padding: 1.2rem 0.7rem;
+  }
+  .aplicacion-icon {
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
+    min-height: 38px;
+    font-size: 1.3rem;
+  }
+}

@@ -1,0 +1,162 @@
+body {
+  background: #111418; /* Fondo oscuro */
+  color: #fff; /* Texto principal blanco */
+  font-family: 'Spline Sans', 'Noto Sans', Arial, sans-serif; /* Tipografía moderna */
+  margin: 0;
+  padding: 0;
+}
+
+/* Contenedor principal para ocupar toda la altura de la pantalla */
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ====== Encabezado principal ====== */
+.main-header {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start; /* Cambiado a flex-start para alinear a la izquierda */
+  background: #181c23;
+  padding: 18px 40px;
+  border-bottom: 1px solid #283039;
+  gap: 40px; /* Espacio entre logo y menú */
+  position: relative; /* Posición relativa para el menú centrado */
+}
+
+/* Logo y título alineados a la izquierda */
+.logo-title {
+  display: flex;
+  align-items: center;
+  gap: 12px; /* Espacio entre logo y texto */
+  min-width: 250px; /* Ajusta según el tamaño de tu logo/título */
+}
+
+/* Imagen del logo: tamaño fijo y margen derecho */
+.logo-img {
+  height: 60px;
+  margin-right: 12px;
+}
+
+/* Título del logo: sin margen extra */
+.logo-title-text {
+  margin: 0;
+  font-size: 1.7rem;
+  font-weight: bold;
+  color: #fff;
+}
+
+/* Área del logo (puedes poner un icono SVG y el nombre) */
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Color del icono del logo */
+.logo-icon svg {
+  color: #0c7ff2;
+}
+
+/* Título del logo */
+.logo-area h2 {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #fff;
+  margin: 0;
+}
+
+/* ====== Menú de navegación principal ====== */
+.main-nav {
+  flex: 1;
+  display: flex;
+  justify-content: center; /* Menú centrado en la barra */
+   justify-content: center; /* Centrar el menú horizontalmente */
+  align-items: center; /* Centrar el menú verticalmente */
+  height: 100%; /* Asegura que el menú ocupe toda la altura del encabezado */
+  z-index: 10; /* Asegura que el menú esté por encima de otros elementos */
+  left: 40%; /* Centrar horizontalmente */  
+  position: absolute; /* Posición absoluta para centrar el menú */
+}
+
+.main-nav ul {
+  display: flex;
+  gap: 2rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  justify-content: center;
+  align-items: center;
+}
+.main-nav li {
+  margin: 0;
+}
+    
+
+.main-nav ul {
+  display: flex;
+  gap: 28px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.main-nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: color 0.2s;
+}
+
+.main-nav a:hover {
+  color: #0c7ff2; /* Color azul al pasar el mouse */
+}
+
+
+/* ====== Pie de página ====== */
+.main-footer {
+  background: #181c23;
+  color: #9cabba;
+  text-align: center;
+  padding: 32px 0 18px 0;
+  margin-top: auto;
+}
+
+/* Enlaces del pie de página */
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 32px;
+  margin-bottom: 18px;
+}
+
+.footer-links a {
+  color: #9cabba;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.2s;
+}
+
+.footer-links a:hover {
+  color: #0c7ff2;
+}
+
+/* ====== Responsividad para pantallas pequeñas ====== */
+@media (max-width: 900px) {
+  .main-header {
+    flex-direction: column;
+    gap: 18px;
+    padding: 18px 10px;
+  }
+  .hero, .why-choose, .featured-courses, .cta {
+    max-width: 98vw;
+    padding: 0 10px;
+  }
+  .features, .courses-list {
+    flex-direction: column;
+    gap: 18px;
+  }
+}
